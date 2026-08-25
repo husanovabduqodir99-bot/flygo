@@ -1,0 +1,8 @@
+{
+  "name": "Remix FlyGo - Flight Booking Platform",
+  "description": "Full-stack modern flight booking platform with real-time search, interactive seat selection, digital e-tickets, user bookings, and comprehensive admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

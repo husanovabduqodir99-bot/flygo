@@ -1,0 +1,6441 @@
+{
+  "users": [
+    {
+      "_id": "usr_admin",
+      "name": "FlyGo Administrator",
+      "email": "admin@flygo.com",
+      "password": "$2b$10$LaHr3rKKoFOiOLPujFLxee..YZyKsU49s31/HJ6uev9uRxo.cL2Aq",
+      "phone": "+1 (555) 019-2831",
+      "passportNumber": "AB9823412",
+      "nationality": "Uzbekistan",
+      "role": "admin",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "status": "active",
+      "createdAt": "2026-07-26T14:13:36.858Z"
+    },
+    {
+      "_id": "usr_demo",
+      "name": "Abduqodir Husanov",
+      "email": "user@flygo.com",
+      "password": "$2b$10$6HfGFJ82OvnHomlqYWYDZu2/HJsOzYfvmsdwR0q9Uracsybvr.AMK",
+      "phone": "+998 90 123 45 67",
+      "passportNumber": "FA1284903",
+      "nationality": "Uzbekistan",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "status": "active",
+      "createdAt": "2026-07-31T14:13:36.858Z"
+    },
+    {
+      "_id": "usr_3",
+      "name": "Sarah Jenkins",
+      "email": "sarah.jenkins@example.com",
+      "password": "$2b$10$gxnFnEYbeA.pZAViwAdZHO7ULppLtt.FNHhO5Sp2apRNP1jWGN8Mu",
+      "phone": "+44 7911 123456",
+      "passportNumber": "GB4490123",
+      "nationality": "United Kingdom",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80",
+      "status": "active",
+      "createdAt": "2026-08-05T14:13:36.858Z"
+    },
+    {
+      "_id": "usr_4",
+      "name": "Emir Demir",
+      "email": "emir.demir@example.com",
+      "password": "$2b$10$gxnFnEYbeA.pZAViwAdZHO7ULppLtt.FNHhO5Sp2apRNP1jWGN8Mu",
+      "phone": "+90 532 987 6543",
+      "passportNumber": "TR8823190",
+      "nationality": "Turkey",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "status": "active",
+      "createdAt": "2026-08-10T14:13:36.858Z"
+    },
+    {
+      "_id": "usr_5",
+      "name": "Elena Rostova",
+      "email": "elena.rostova@example.com",
+      "password": "$2b$10$gxnFnEYbeA.pZAViwAdZHO7ULppLtt.FNHhO5Sp2apRNP1jWGN8Mu",
+      "phone": "+7 916 555 4321",
+      "passportNumber": "RU7198234",
+      "nationality": "Russia",
+      "role": "user",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
+      "status": "active",
+      "createdAt": "2026-08-15T14:13:36.858Z"
+    }
+  ],
+  "airports": [
+    {
+      "_id": "apt_tas",
+      "name": "Islam Karimov Tashkent International Airport",
+      "code": "TAS",
+      "city": "Tashkent",
+      "country": "Uzbekistan",
+      "terminal": "Terminal 2 (International)",
+      "createdAt": "2026-08-25T14:13:36.856Z"
+    },
+    {
+      "_id": "apt_ist",
+      "name": "Istanbul International Airport",
+      "code": "IST",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "terminal": "Main Terminal",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_dxb",
+      "name": "Dubai International Airport",
+      "code": "DXB",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "terminal": "Terminal 3",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_svo",
+      "name": "Sheremetyevo Alexander S. Pushkin International Airport",
+      "code": "SVO",
+      "city": "Moscow",
+      "country": "Russia",
+      "terminal": "Terminal C",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_icn",
+      "name": "Incheon International Airport",
+      "code": "ICN",
+      "city": "Seoul",
+      "country": "South Korea",
+      "terminal": "Terminal 1",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_lhr",
+      "name": "London Heathrow Airport",
+      "code": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "terminal": "Terminal 4",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_fra",
+      "name": "Frankfurt am Main Airport",
+      "code": "FRA",
+      "city": "Frankfurt",
+      "country": "Germany",
+      "terminal": "Terminal 1",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    },
+    {
+      "_id": "apt_jfk",
+      "name": "John F. Kennedy International Airport",
+      "code": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "terminal": "Terminal 7",
+      "createdAt": "2026-08-25T14:13:36.858Z"
+    }
+  ],
+  "flights": [
+    {
+      "_id": "flt_3",
+      "airline": "Emirates",
+      "flightNumber": "EK-752",
+      "aircraft": "Boeing 777-300ER",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "DXB",
+        "city": "Dubai",
+        "airportName": "Dubai Intl Airport",
+        "country": "UAE",
+        "terminal": "T3"
+      },
+      "departureDate": "2026-08-26",
+      "departureTime": "04:15",
+      "arrivalDate": "2026-08-26",
+      "arrivalTime": "07:00",
+      "duration": "3h 45m",
+      "durationMinutes": 225,
+      "stops": 0,
+      "price": 290,
+      "businessPrice": 740,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 19,
+      "baggage": "30kg check-in + 7kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-17T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_5",
+      "airline": "Aeroflot",
+      "flightNumber": "SU-1871",
+      "aircraft": "Airbus A330-300",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "SVO",
+        "city": "Moscow",
+        "airportName": "Sheremetyevo Airport",
+        "country": "Russia",
+        "terminal": "TC"
+      },
+      "departureDate": "2026-08-26",
+      "departureTime": "06:00",
+      "arrivalDate": "2026-08-26",
+      "arrivalTime": "08:20",
+      "duration": "4h 20m",
+      "durationMinutes": 260,
+      "stops": 0,
+      "price": 210,
+      "businessPrice": 560,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 25,
+      "baggage": "23kg check-in + 10kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-19T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_1",
+      "airline": "Uzbekistan Airways",
+      "flightNumber": "HY-271",
+      "aircraft": "Boeing 787-8 Dreamliner",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "IST",
+        "city": "Istanbul",
+        "airportName": "Istanbul Airport",
+        "country": "Turkey",
+        "terminal": "Main"
+      },
+      "departureDate": "2026-08-26",
+      "departureTime": "08:30",
+      "arrivalDate": "2026-08-26",
+      "arrivalTime": "11:45",
+      "duration": "5h 15m",
+      "durationMinutes": 315,
+      "stops": 0,
+      "price": 320,
+      "businessPrice": 780,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 26,
+      "baggage": "32kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-15T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_8",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK-1985",
+      "aircraft": "Boeing 737-800",
+      "from": {
+        "code": "IST",
+        "city": "Istanbul",
+        "airportName": "Istanbul Airport",
+        "country": "Turkey",
+        "terminal": "Main"
+      },
+      "to": {
+        "code": "LHR",
+        "city": "London",
+        "airportName": "Heathrow Airport",
+        "country": "United Kingdom",
+        "terminal": "T2"
+      },
+      "departureDate": "2026-08-26",
+      "departureTime": "09:15",
+      "arrivalDate": "2026-08-26",
+      "arrivalTime": "11:30",
+      "duration": "4h 15m",
+      "durationMinutes": 255,
+      "stops": 0,
+      "price": 210,
+      "businessPrice": 590,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 28,
+      "baggage": "23kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-22T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_2",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK-369",
+      "aircraft": "Airbus A350-900",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "IST",
+        "city": "Istanbul",
+        "airportName": "Istanbul Airport",
+        "country": "Turkey",
+        "terminal": "Main"
+      },
+      "departureDate": "2026-08-26",
+      "departureTime": "17:40",
+      "arrivalDate": "2026-08-26",
+      "arrivalTime": "21:05",
+      "duration": "5h 25m",
+      "durationMinutes": 325,
+      "stops": 0,
+      "price": 360,
+      "businessPrice": 890,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 22,
+      "baggage": "30kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-16T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_9",
+      "airline": "Emirates",
+      "flightNumber": "EK-001",
+      "aircraft": "Airbus A380-800",
+      "from": {
+        "code": "DXB",
+        "city": "Dubai",
+        "airportName": "Dubai Intl Airport",
+        "country": "UAE",
+        "terminal": "T3"
+      },
+      "to": {
+        "code": "LHR",
+        "city": "London",
+        "airportName": "Heathrow Airport",
+        "country": "United Kingdom",
+        "terminal": "T3"
+      },
+      "departureDate": "2026-08-27",
+      "departureTime": "07:45",
+      "arrivalDate": "2026-08-27",
+      "arrivalTime": "12:25",
+      "duration": "7h 40m",
+      "durationMinutes": 460,
+      "stops": 0,
+      "price": 450,
+      "businessPrice": 1450,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 15,
+      "baggage": "30kg check-in + 7kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-22T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_4",
+      "airline": "Flydubai",
+      "flightNumber": "FZ-1942",
+      "aircraft": "Boeing 737 MAX 8",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "DXB",
+        "city": "Dubai",
+        "airportName": "Dubai Intl Airport",
+        "country": "UAE",
+        "terminal": "T2"
+      },
+      "departureDate": "2026-08-27",
+      "departureTime": "13:50",
+      "arrivalDate": "2026-08-27",
+      "arrivalTime": "16:30",
+      "duration": "3h 40m",
+      "durationMinutes": 220,
+      "stops": 0,
+      "price": 245,
+      "businessPrice": 620,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 30,
+      "baggage": "20kg check-in + 7kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-18T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_12",
+      "airline": "British Airways",
+      "flightNumber": "BA-118",
+      "aircraft": "Boeing 777-200",
+      "from": {
+        "code": "LHR",
+        "city": "London",
+        "airportName": "Heathrow Airport",
+        "country": "United Kingdom",
+        "terminal": "T5"
+      },
+      "to": {
+        "code": "JFK",
+        "city": "New York",
+        "airportName": "JFK Airport",
+        "country": "USA",
+        "terminal": "T7"
+      },
+      "departureDate": "2026-08-27",
+      "departureTime": "16:00",
+      "arrivalDate": "2026-08-27",
+      "arrivalTime": "19:10",
+      "duration": "8h 10m",
+      "durationMinutes": 490,
+      "stops": 0,
+      "price": 610,
+      "businessPrice": 1820,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 22,
+      "baggage": "23kg check-in + 10kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-24T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_10",
+      "airline": "Turkish Airlines",
+      "flightNumber": "TK-760",
+      "aircraft": "Airbus A330-200",
+      "from": {
+        "code": "IST",
+        "city": "Istanbul",
+        "airportName": "Istanbul Airport",
+        "country": "Turkey",
+        "terminal": "Main"
+      },
+      "to": {
+        "code": "DXB",
+        "city": "Dubai",
+        "airportName": "Dubai Intl Airport",
+        "country": "UAE",
+        "terminal": "T1"
+      },
+      "departureDate": "2026-08-27",
+      "departureTime": "20:10",
+      "arrivalDate": "2026-08-28",
+      "arrivalTime": "01:50",
+      "duration": "4h 40m",
+      "durationMinutes": 280,
+      "stops": 0,
+      "price": 280,
+      "businessPrice": 720,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 23,
+      "baggage": "30kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-23T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_6",
+      "airline": "Korean Air",
+      "flightNumber": "KE-942",
+      "aircraft": "Boeing 777-200ER",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "ICN",
+        "city": "Seoul",
+        "airportName": "Incheon Airport",
+        "country": "South Korea",
+        "terminal": "T1"
+      },
+      "departureDate": "2026-08-27",
+      "departureTime": "21:20",
+      "arrivalDate": "2026-08-28",
+      "arrivalTime": "07:35",
+      "duration": "6h 15m",
+      "durationMinutes": 375,
+      "stops": 0,
+      "price": 490,
+      "businessPrice": 1180,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 18,
+      "baggage": "23kg check-in + 10kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-20T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_7",
+      "airline": "Uzbekistan Airways",
+      "flightNumber": "HY-201",
+      "aircraft": "Boeing 787-8 Dreamliner",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "LHR",
+        "city": "London",
+        "airportName": "Heathrow Airport",
+        "country": "United Kingdom",
+        "terminal": "T4"
+      },
+      "departureDate": "2026-08-28",
+      "departureTime": "11:10",
+      "arrivalDate": "2026-08-28",
+      "arrivalTime": "15:20",
+      "duration": "7h 10m",
+      "durationMinutes": 430,
+      "stops": 0,
+      "price": 520,
+      "businessPrice": 1350,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 21,
+      "baggage": "32kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-21T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_11",
+      "airline": "Lufthansa",
+      "flightNumber": "LH-440",
+      "aircraft": "Airbus A350-900",
+      "from": {
+        "code": "FRA",
+        "city": "Frankfurt",
+        "airportName": "Frankfurt Airport",
+        "country": "Germany",
+        "terminal": "T1"
+      },
+      "to": {
+        "code": "JFK",
+        "city": "New York",
+        "airportName": "JFK Airport",
+        "country": "USA",
+        "terminal": "T1"
+      },
+      "departureDate": "2026-08-28",
+      "departureTime": "13:30",
+      "arrivalDate": "2026-08-28",
+      "arrivalTime": "16:15",
+      "duration": "8h 45m",
+      "durationMinutes": 525,
+      "stops": 0,
+      "price": 680,
+      "businessPrice": 1980,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 16,
+      "baggage": "23kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-23T14:13:36.864Z"
+    },
+    {
+      "_id": "flt_13",
+      "airline": "Uzbekistan Airways",
+      "flightNumber": "HY-231",
+      "aircraft": "Airbus A321neo",
+      "from": {
+        "code": "TAS",
+        "city": "Tashkent",
+        "airportName": "Tashkent Intl Airport",
+        "country": "Uzbekistan",
+        "terminal": "T2"
+      },
+      "to": {
+        "code": "FRA",
+        "city": "Frankfurt",
+        "airportName": "Frankfurt Airport",
+        "country": "Germany",
+        "terminal": "T1"
+      },
+      "departureDate": "2026-08-29",
+      "departureTime": "05:45",
+      "arrivalDate": "2026-08-29",
+      "arrivalTime": "09:20",
+      "duration": "6h 35m",
+      "durationMinutes": 395,
+      "stops": 0,
+      "price": 440,
+      "businessPrice": 1100,
+      "economySeats": 32,
+      "businessSeats": 8,
+      "availableSeats": 27,
+      "baggage": "32kg check-in + 8kg cabin",
+      "status": "scheduled",
+      "seats": [
+        {
+          "seatNumber": "1A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "1D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2A",
+          "class": "business",
+          "price": 80,
+          "isOccupied": true,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2B",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2C",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "2D",
+          "class": "business",
+          "price": 80,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "3D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "4A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "4D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "5D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "6A",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6B",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6C",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "6D",
+          "class": "economy",
+          "price": 25,
+          "isOccupied": false,
+          "isPremium": true
+        },
+        {
+          "seatNumber": "7A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "7D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "8D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "9D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10A",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10B",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10C",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": true,
+          "isPremium": false
+        },
+        {
+          "seatNumber": "10D",
+          "class": "economy",
+          "price": 0,
+          "isOccupied": false,
+          "isPremium": false
+        }
+      ],
+      "createdAt": "2026-08-25T14:13:36.864Z"
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "bk_1787667383422_kue9b",
+      "createdAt": "2026-08-25T14:16:23.422Z",
+      "bookingNumber": "FG-889233",
+      "userId": "usr_demo",
+      "flightId": "flt_10",
+      "flight": {
+        "_id": "flt_10",
+        "airline": "Turkish Airlines",
+        "flightNumber": "TK-760",
+        "aircraft": "Airbus A330-200",
+        "from": {
+          "code": "IST",
+          "city": "Istanbul",
+          "airportName": "Istanbul Airport",
+          "country": "Turkey",
+          "terminal": "Main"
+        },
+        "to": {
+          "code": "DXB",
+          "city": "Dubai",
+          "airportName": "Dubai Intl Airport",
+          "country": "UAE",
+          "terminal": "T1"
+        },
+        "departureDate": "2026-08-27",
+        "departureTime": "20:10",
+        "arrivalDate": "2026-08-28",
+        "arrivalTime": "01:50",
+        "duration": "4h 40m",
+        "durationMinutes": 280,
+        "stops": 0,
+        "price": 280,
+        "businessPrice": 720,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 23,
+        "baggage": "30kg check-in + 8kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-23T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "cvbn",
+          "lastName": "cvbn",
+          "email": "dilraborasulova30@gmail.com",
+          "phone": "+998770700157",
+          "passportNumber": "SD12345",
+          "nationality": "Uzbekistan",
+          "passengerType": "adult",
+          "extraLuggage": false
+        }
+      ],
+      "selectedSeats": [
+        "1E"
+      ],
+      "flightClass": "business",
+      "baggage": "30kg check-in + 8kg cabin",
+      "basePrice": 720,
+      "seatFee": 0,
+      "taxFee": 72,
+      "totalPrice": 792,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "qrCodeData": "FLYGO-BK-FG-889233-TK-760-IST-DXB-1E"
+    },
+    {
+      "_id": "bk_1",
+      "bookingNumber": "FG-829341",
+      "userId": "usr_demo",
+      "flightId": "flt_1",
+      "flight": {
+        "_id": "flt_1",
+        "airline": "Uzbekistan Airways",
+        "flightNumber": "HY-271",
+        "aircraft": "Boeing 787-8 Dreamliner",
+        "from": {
+          "code": "TAS",
+          "city": "Tashkent",
+          "airportName": "Tashkent Intl Airport",
+          "country": "Uzbekistan",
+          "terminal": "T2"
+        },
+        "to": {
+          "code": "IST",
+          "city": "Istanbul",
+          "airportName": "Istanbul Airport",
+          "country": "Turkey",
+          "terminal": "Main"
+        },
+        "departureDate": "2026-08-26",
+        "departureTime": "08:30",
+        "arrivalDate": "2026-08-26",
+        "arrivalTime": "11:45",
+        "duration": "5h 15m",
+        "durationMinutes": 315,
+        "stops": 0,
+        "price": 320,
+        "businessPrice": 780,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 26,
+        "baggage": "32kg check-in + 8kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-15T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "Abduqodir",
+          "lastName": "Husanov",
+          "dateOfBirth": "1999-05-14",
+          "passportNumber": "FA1284903",
+          "nationality": "Uzbekistan",
+          "email": "user@flygo.com",
+          "phone": "+998 90 123 45 67",
+          "mealPreference": "Standard Meal",
+          "extraLuggage": false
+        }
+      ],
+      "selectedSeats": [
+        "4A"
+      ],
+      "flightClass": "economy",
+      "baggage": "32kg check-in + 8kg cabin",
+      "basePrice": 320,
+      "seatFee": 25,
+      "taxFee": 32,
+      "totalPrice": 377,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "qrCodeData": "FLYGO-BK-FG-829341-HY271-TAS-IST-4A",
+      "createdAt": "2026-08-21T14:13:36.864Z"
+    },
+    {
+      "_id": "bk_2",
+      "bookingNumber": "FG-519204",
+      "userId": "usr_demo",
+      "flightId": "flt_3",
+      "flight": {
+        "_id": "flt_3",
+        "airline": "Emirates",
+        "flightNumber": "EK-752",
+        "aircraft": "Boeing 777-300ER",
+        "from": {
+          "code": "TAS",
+          "city": "Tashkent",
+          "airportName": "Tashkent Intl Airport",
+          "country": "Uzbekistan",
+          "terminal": "T2"
+        },
+        "to": {
+          "code": "DXB",
+          "city": "Dubai",
+          "airportName": "Dubai Intl Airport",
+          "country": "UAE",
+          "terminal": "T3"
+        },
+        "departureDate": "2026-08-26",
+        "departureTime": "04:15",
+        "arrivalDate": "2026-08-26",
+        "arrivalTime": "07:00",
+        "duration": "3h 45m",
+        "durationMinutes": 225,
+        "stops": 0,
+        "price": 290,
+        "businessPrice": 740,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 19,
+        "baggage": "30kg check-in + 7kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-17T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "Abduqodir",
+          "lastName": "Husanov",
+          "dateOfBirth": "1999-05-14",
+          "passportNumber": "FA1284903",
+          "nationality": "Uzbekistan",
+          "email": "user@flygo.com",
+          "phone": "+998 90 123 45 67",
+          "mealPreference": "Halal Meal",
+          "extraLuggage": true
+        }
+      ],
+      "selectedSeats": [
+        "1B"
+      ],
+      "flightClass": "business",
+      "baggage": "30kg check-in + 7kg cabin",
+      "basePrice": 740,
+      "seatFee": 80,
+      "taxFee": 65,
+      "totalPrice": 885,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "qrCodeData": "FLYGO-BK-FG-519204-EK752-TAS-DXB-1B",
+      "createdAt": "2026-08-23T14:13:36.864Z"
+    },
+    {
+      "_id": "bk_3",
+      "bookingNumber": "FG-338190",
+      "userId": "usr_3",
+      "flightId": "flt_8",
+      "flight": {
+        "_id": "flt_8",
+        "airline": "Turkish Airlines",
+        "flightNumber": "TK-1985",
+        "aircraft": "Boeing 737-800",
+        "from": {
+          "code": "IST",
+          "city": "Istanbul",
+          "airportName": "Istanbul Airport",
+          "country": "Turkey",
+          "terminal": "Main"
+        },
+        "to": {
+          "code": "LHR",
+          "city": "London",
+          "airportName": "Heathrow Airport",
+          "country": "United Kingdom",
+          "terminal": "T2"
+        },
+        "departureDate": "2026-08-26",
+        "departureTime": "09:15",
+        "arrivalDate": "2026-08-26",
+        "arrivalTime": "11:30",
+        "duration": "4h 15m",
+        "durationMinutes": 255,
+        "stops": 0,
+        "price": 210,
+        "businessPrice": 590,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 28,
+        "baggage": "23kg check-in + 8kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-22T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "Sarah",
+          "lastName": "Jenkins",
+          "dateOfBirth": "1992-11-20",
+          "passportNumber": "GB4490123",
+          "nationality": "United Kingdom",
+          "email": "sarah.jenkins@example.com",
+          "phone": "+44 7911 123456",
+          "mealPreference": "Vegetarian Meal",
+          "extraLuggage": false
+        }
+      ],
+      "selectedSeats": [
+        "5C"
+      ],
+      "flightClass": "economy",
+      "baggage": "23kg check-in + 8kg cabin",
+      "basePrice": 210,
+      "seatFee": 0,
+      "taxFee": 25,
+      "totalPrice": 235,
+      "paymentMethod": "Debit Card",
+      "paymentStatus": "paid",
+      "status": "Completed",
+      "qrCodeData": "FLYGO-BK-FG-338190-TK1985-IST-LHR-5C",
+      "createdAt": "2026-08-13T14:13:36.864Z"
+    },
+    {
+      "_id": "bk_4",
+      "bookingNumber": "FG-910245",
+      "userId": "usr_4",
+      "flightId": "flt_2",
+      "flight": {
+        "_id": "flt_2",
+        "airline": "Turkish Airlines",
+        "flightNumber": "TK-369",
+        "aircraft": "Airbus A350-900",
+        "from": {
+          "code": "TAS",
+          "city": "Tashkent",
+          "airportName": "Tashkent Intl Airport",
+          "country": "Uzbekistan",
+          "terminal": "T2"
+        },
+        "to": {
+          "code": "IST",
+          "city": "Istanbul",
+          "airportName": "Istanbul Airport",
+          "country": "Turkey",
+          "terminal": "Main"
+        },
+        "departureDate": "2026-08-26",
+        "departureTime": "17:40",
+        "arrivalDate": "2026-08-26",
+        "arrivalTime": "21:05",
+        "duration": "5h 25m",
+        "durationMinutes": 325,
+        "stops": 0,
+        "price": 360,
+        "businessPrice": 890,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 22,
+        "baggage": "30kg check-in + 8kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-16T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "Emir",
+          "lastName": "Demir",
+          "dateOfBirth": "1988-03-09",
+          "passportNumber": "TR8823190",
+          "nationality": "Turkey",
+          "email": "emir.demir@example.com",
+          "phone": "+90 532 987 6543",
+          "mealPreference": "Standard Meal",
+          "extraLuggage": false
+        }
+      ],
+      "selectedSeats": [
+        "6D"
+      ],
+      "flightClass": "economy",
+      "baggage": "30kg check-in + 8kg cabin",
+      "basePrice": 360,
+      "seatFee": 0,
+      "taxFee": 35,
+      "totalPrice": 395,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "paid",
+      "status": "Confirmed",
+      "qrCodeData": "FLYGO-BK-FG-910245-TK369-TAS-IST-6D",
+      "createdAt": "2026-08-24T14:13:36.864Z"
+    },
+    {
+      "_id": "bk_5",
+      "bookingNumber": "FG-448201",
+      "userId": "usr_5",
+      "flightId": "flt_5",
+      "flight": {
+        "_id": "flt_5",
+        "airline": "Aeroflot",
+        "flightNumber": "SU-1871",
+        "aircraft": "Airbus A330-300",
+        "from": {
+          "code": "TAS",
+          "city": "Tashkent",
+          "airportName": "Tashkent Intl Airport",
+          "country": "Uzbekistan",
+          "terminal": "T2"
+        },
+        "to": {
+          "code": "SVO",
+          "city": "Moscow",
+          "airportName": "Sheremetyevo Airport",
+          "country": "Russia",
+          "terminal": "TC"
+        },
+        "departureDate": "2026-08-26",
+        "departureTime": "06:00",
+        "arrivalDate": "2026-08-26",
+        "arrivalTime": "08:20",
+        "duration": "4h 20m",
+        "durationMinutes": 260,
+        "stops": 0,
+        "price": 210,
+        "businessPrice": 560,
+        "economySeats": 32,
+        "businessSeats": 8,
+        "availableSeats": 25,
+        "baggage": "23kg check-in + 10kg cabin",
+        "status": "scheduled",
+        "seats": [
+          {
+            "seatNumber": "1A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "1D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2A",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2B",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2C",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "2D",
+            "class": "business",
+            "price": 80,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "3D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "4A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "4D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "5D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "6A",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6B",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6C",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": false,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "6D",
+            "class": "economy",
+            "price": 25,
+            "isOccupied": true,
+            "isPremium": true
+          },
+          {
+            "seatNumber": "7A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "7D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "8D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "9D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10A",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10B",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10C",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": true,
+            "isPremium": false
+          },
+          {
+            "seatNumber": "10D",
+            "class": "economy",
+            "price": 0,
+            "isOccupied": false,
+            "isPremium": false
+          }
+        ],
+        "createdAt": "2026-08-19T14:13:36.864Z"
+      },
+      "passengers": [
+        {
+          "firstName": "Elena",
+          "lastName": "Rostova",
+          "dateOfBirth": "1995-08-17",
+          "passportNumber": "RU7198234",
+          "nationality": "Russia",
+          "email": "elena.rostova@example.com",
+          "phone": "+7 916 555 4321",
+          "mealPreference": "Standard Meal",
+          "extraLuggage": false
+        }
+      ],
+      "selectedSeats": [
+        "7A"
+      ],
+      "flightClass": "economy",
+      "baggage": "23kg check-in + 10kg cabin",
+      "basePrice": 210,
+      "seatFee": 0,
+      "taxFee": 20,
+      "totalPrice": 230,
+      "paymentMethod": "Credit Card",
+      "paymentStatus": "paid",
+      "status": "Cancelled",
+      "qrCodeData": "FLYGO-BK-FG-448201-SU1871-TAS-SVO-7A",
+      "createdAt": "2026-08-19T14:13:36.864Z"
+    }
+  ],
+  "payments": [
+    {
+      "_id": "pay_bk_1",
+      "bookingId": "bk_1",
+      "bookingNumber": "FG-829341",
+      "userId": "usr_demo",
+      "amount": 377,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "Abduqodir Husanov",
+      "status": "success",
+      "createdAt": "2026-08-21T14:13:36.864Z"
+    },
+    {
+      "_id": "pay_bk_2",
+      "bookingId": "bk_2",
+      "bookingNumber": "FG-519204",
+      "userId": "usr_demo",
+      "amount": 885,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "Abduqodir Husanov",
+      "status": "success",
+      "createdAt": "2026-08-23T14:13:36.864Z"
+    },
+    {
+      "_id": "pay_bk_3",
+      "bookingId": "bk_3",
+      "bookingNumber": "FG-338190",
+      "userId": "usr_3",
+      "amount": 235,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "Sarah Jenkins",
+      "status": "success",
+      "createdAt": "2026-08-13T14:13:36.864Z"
+    },
+    {
+      "_id": "pay_bk_4",
+      "bookingId": "bk_4",
+      "bookingNumber": "FG-910245",
+      "userId": "usr_4",
+      "amount": 395,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "Emir Demir",
+      "status": "success",
+      "createdAt": "2026-08-24T14:13:36.864Z"
+    },
+    {
+      "_id": "pay_bk_5",
+      "bookingId": "bk_5",
+      "bookingNumber": "FG-448201",
+      "userId": "usr_5",
+      "amount": 230,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "Elena Rostova",
+      "status": "refunded",
+      "createdAt": "2026-08-19T14:13:36.864Z"
+    },
+    {
+      "_id": "pay_1787667383429_fqwqw",
+      "createdAt": "2026-08-25T14:16:23.429Z",
+      "bookingId": "bk_1787667383422_kue9b",
+      "bookingNumber": "FG-889233",
+      "userId": "usr_demo",
+      "amount": 792,
+      "currency": "USD",
+      "cardLast4": "4242",
+      "cardHolder": "cvbn cvbn",
+      "status": "success"
+    }
+  ]
+}
