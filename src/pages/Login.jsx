@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Plane, Mail, Lock, AlertCircle, ArrowRight } from 'lucide-react';
+import { Plane, Mail, Lock, Eye, EyeOff, AlertCircle, ArrowRight } from 'lucide-react';
 import { useAuthStore } from '../store/useStore.js';
 
 export const Login = () => {
@@ -8,8 +8,9 @@ export const Login = () => {
   const location = useLocation();
   const { login } = useAuthStore();
 
-  const [email, setEmail] = useState('demo@flygo.com');
-  const [password, setPassword] = useState('password123');
+  const [email, setEmail] = useState('user@flygo.com');
+  const [password, setPassword] = useState('user12345');
+  const [showPassword, setShowPassword] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState(null);
 
@@ -31,12 +32,13 @@ export const Login = () => {
   };
 
   const handleQuickLogin = (role) => {
+    setErrorMessage(null);
     if (role === 'admin') {
       setEmail('admin@flygo.com');
-      setPassword('admin123');
+      setPassword('admin12345');
     } else {
-      setEmail('demo@flygo.com');
-      setPassword('password123');
+      setEmail('user@flygo.com');
+      setPassword('user12345');
     }
   };
 
@@ -114,13 +116,21 @@ export const Login = () => {
               </label>
               <div className="relative">
                 <input
-                  type="password"
+                  type={showPassword ? 'text' : 'password'}
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-white focus:ring-2 focus:ring-blue-600 pl-11"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-900 dark:text-white focus:ring-2 focus:ring-blue-600 pl-11 pr-11"
                   required
                 />
                 <Lock className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword(!showPassword)}
+                  className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer p-1"
+                  title={showPassword ? 'Hide password' : 'Show password'}
+                >
+                  {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
               </div>
             </div>
 
