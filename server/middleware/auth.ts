@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
-import { db } from '../db.js';
-import { IUser } from '../types.js';
+import { db } from '../db';
+import { IUser } from '../types';
 
 const JWT_SECRET = process.env.JWT_SECRET || 'flygo_jwt_secret_2026';
 

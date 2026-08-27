@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import bcrypt from 'bcryptjs';
-import { IUser, IAirport, IFlight, IBooking, IPayment, ISeat } from './types.js';
+import { IUser, IAirport, IFlight, IBooking, IPayment, ISeat } from './types';
 
 const DATA_DIR = path.join(process.cwd(), 'data');
 const DB_FILE = path.join(DATA_DIR, 'db.json');

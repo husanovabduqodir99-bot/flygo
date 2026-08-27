@@ -1,6 +1,6 @@
 import { Router, Request, Response } from 'express';
-import { db } from '../db.js';
-import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth.js';
+import { db } from '../db';
+import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth';
 
 const router = Router();
 
@@ -89,4 +89,5 @@ router.delete('/:id', authMiddleware, adminMiddleware, (req: AuthenticatedReques
   }
 });
 
+export { router as airportRoutes };
 export default router;

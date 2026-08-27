@@ -2,15 +2,15 @@ import express from 'express';
 import path from 'path';
 import dotenv from 'dotenv';
 import { createServer as createViteServer } from 'vite';
-import { initDatabase } from './server/db.js';
+import { initDatabase } from './server/db';
 
 // Route imports
-import authRoutes from './server/routes/auth.js';
-import flightRoutes from './server/routes/flights.js';
-import airportRoutes from './server/routes/airports.js';
-import bookingRoutes from './server/routes/bookings.js';
-import userRoutes from './server/routes/users.js';
-import adminRoutes from './server/routes/admin.js';
+import authRoutes from './server/routes/auth';
+import flightRoutes from './server/routes/flights';
+import airportRoutes from './server/routes/airports';
+import bookingRoutes from './server/routes/bookings';
+import userRoutes from './server/routes/users';
+import adminRoutes from './server/routes/admin';
 
 dotenv.config();
 

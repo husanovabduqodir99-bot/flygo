@@ -1,7 +1,7 @@
 import { Router, Request, Response } from 'express';
-import { db } from '../db.js';
-import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth.js';
-import { IBooking, IPassenger, FlightClass } from '../types.js';
+import { db } from '../db';
+import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth';
+import { IBooking, IPassenger, FlightClass } from '../types';
 
 const router = Router();
 
@@ -245,4 +245,5 @@ router.put('/admin/:id/status', authMiddleware, adminMiddleware, (req: Authentic
   }
 });
 
+export { router as bookingRoutes };
 export default router;

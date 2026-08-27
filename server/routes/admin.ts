@@ -1,6 +1,6 @@
 import { Router, Response } from 'express';
-import { db } from '../db.js';
-import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth.js';
+import { db } from '../db';
+import { authMiddleware, adminMiddleware, AuthenticatedRequest } from '../middleware/auth';
 
 const router = Router();
 
@@ -180,4 +180,5 @@ router.get('/revenue', authMiddleware, adminMiddleware, (_req: AuthenticatedRequ
   }
 });
 
+export { router as adminRoutes };
 export default router;
